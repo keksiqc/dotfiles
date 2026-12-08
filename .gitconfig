@@ -34,6 +34,8 @@
 
 [delta]
 	navigate = true
+	line-numbers = true
+	syntax-theme = Catppuccin Mocha
 
 [credential "https://github.com"]
 	helper = !gh auth git-credential
