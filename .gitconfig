@@ -20,8 +20,21 @@
 
 [push]
 	autoSetupRemote = true
-	default = current
+	default = simple
 	followTags = true
+
+[fetch]
+	prune = true
+
+[rerere]
+	enabled = true
+
+[rebase]
+	autostash = true
+	autoSquash = true
+
+[branch]
+    sort = -committerdate
 
 [merge]
 	conflictStyle = zdiff3
