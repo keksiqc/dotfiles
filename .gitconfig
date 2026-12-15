@@ -3,7 +3,7 @@
 	email = "git@keksi.dev"
 
 [core]
-	pager = delta
+	pager = hunk pager
 
 [alias]
 	unstage = reset HEAD --
@@ -36,19 +36,8 @@
 [branch]
     sort = -committerdate
 
-[merge]
-	conflictStyle = zdiff3
-
-[interactive]
-	diffFilter = delta --color-only
-
 [color]
 	ui = auto
-
-[delta]
-	navigate = true
-	line-numbers = true
-	syntax-theme = Catppuccin Mocha
 
 [credential "https://github.com"]
 	helper = !gh auth git-credential

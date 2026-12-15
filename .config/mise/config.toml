@@ -47,6 +47,7 @@ act = "latest"
 jactionlint = "latest"
 pinact = "latest"
 zizmor = "latest"
+hunk = "latest"
 
 # AI tools
 claude = "latest"
