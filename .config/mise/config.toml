@@ -44,9 +44,8 @@ ryl = "latest"
 
 # GitHub Actions
 act = "latest"
-jactionlint = "latest"
+arbitre = "3.0.0"
 pinact = "latest"
-zizmor = "latest"
 hunk = "latest"
 
 # AI tools
